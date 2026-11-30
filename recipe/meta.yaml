@@ -8,11 +8,11 @@
 {% set mkl_buildnum = "11" %}  # [linux]
 {% set mkl_buildnum = "12" %}  # [win]
 # this variable defines oneDAL specific version
-{% set dal_version = "2026.2.0" %}
+{% set dal_version = "2026.3.0" %}
 # this variable defines oneDAL specific buildnum
 {% set dal_buildnum = "" %}
-{% set dal_buildnum = "299" %}  # [linux]
-{% set dal_buildnum = "300" %}  # [win]
+{% set dal_buildnum = "519" %}  # [linux]
+{% set dal_buildnum = "518" %}  # [win]
 # this variable defines openmp specific version
 {% set openmp_version = "2026.2.0" %}
 # this variable defines openmp specific buildnum
@@ -145,28 +145,28 @@ source:
     no_hoist: true
   {% endif %}
   - url: {{ intel_ch }}/{{ target_platform }}/dal-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
-    sha256: e42874878708c1c82c4b0acaae3374e2ebf18482bf19e5a7bd6f621318f1ebc2  # [linux]
-    sha256: 730f7841165addf6830d923588450b489b98d8433658fb6fcd0dfcf04e81c7c5  # [win]
+    sha256: 7436c6d125222dc65d893a5354c2ce58739fc1c0af3ddc634b92f383092c137e  # [linux]
+    sha256: 56466def9ebc97ac05ae9022c23097fcca60f5d30fcd4d17ff62461d3d485933  # [win]
     folder: dal
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/dal-gpu-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
-    sha256: 60e91f8a9c507e2d663be3be20889198b5c6b0a665bfcb2bc53d7c5dd94032ba  # [linux]
-    sha256: a2bcdacea3248a243cc541d2f99733707a2a23893661e74238cab4573594d9a7  # [win]
+    sha256: cc88e144a65168a1f5da58a1ee0e9dde94e46f5fc868a56ae94661cfd9b8402a  # [linux]
+    sha256: 247ca92a4ac5f134580432d11cb4d03ada8af20d4e0045e018566ced176a8bb8  # [win]
     folder: dal-gpu
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/dal-include-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
-    sha256: c20ba310f867170b698cd56aa961b7f62ed2d99b80c06ddb52ba9da5f9f235a6  # [linux]
-    sha256: 779a299c5b403bd5f71e992a9ca901c146b1d8519225cf07e599aba3487a6225  # [win]
+    sha256: ec8b2ecbc3d554fac283219f7730b1481cc7aa2f5b7b8014cae527093c63fd1c  # [linux]
+    sha256: a0d4636c1849d32d431bbdfd460f63691df8d26922e93535021afaef64a3b230  # [win]
     folder: dal-include
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/dal-static-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
-    sha256: 9e29bda7b478a788cc4b7974bdf36201c6e257e752da1b313ca7d1c168b1ec16  # [linux]
-    sha256: 90592152c890f9bd426d037c0f2c6e1a261401628fdfc3c52b2f2f0066081e88  # [win]
+    sha256: 7b58b8898b4f23e92465b1f1c9b8dfea75ce4ab59c1dc0da560ef2de62118a55  # [linux]
+    sha256: e8e922d3c7107922c768d03e45b751de9d9f7f337f2a23a8cf81abc804d64e4b  # [win]
     folder: dal-static
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/dal-devel-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
-    sha256: c40adf72b82edb92d31969343c0c16a8d8138af4b2e48a09713dd1353afa0ad1  # [linux]
-    sha256: 4db5cf28ef0b62a2db8bffb1c08f1b51590505f531eacd567b0da9ad699b1c3c  # [win]
+    sha256: 79294c035a1b1725fbaf6fbbcd62096eb7f0e014ba3d92d95d6bcd746927ebb1  # [linux]
+    sha256: b5e9279b29241e227eec7eaf66a3af42219b92b12e4f49d5a92fa33fbecfbf0b  # [win]
     folder: dal-devel
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/impi_rt-{{ impi_version }}-intel_{{ impi_buildnum }}.conda
