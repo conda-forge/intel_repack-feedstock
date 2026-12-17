@@ -61,77 +61,124 @@ package:
 
 source:
   - url: {{ intel_ch }}/{{ target_platform }}/mkl-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: f68d11053d5e986752d55f2b72f9e9eb0e7566883f8ef18a3fb42225e1d83ae6  # [linux]
+    sha256: 1d1674b2f88159ee4cb8b8112dd61e29113493beb36c6fe121273c155b59a00f  # [win]
     folder: mkl
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/mkl-devel-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: 91350411b0b0b80a15af4093d7a63b424248bcdb533a77ed6c6e7610d54edca6  # [linux]
+    sha256: 61424bbae2dc01d0bb4edec06a2da710413b126016df847b66db488280be7aec  # [win]
     folder: mkl-devel
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/mkl-include-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: 97d961fc88e6409aea2d7d3056753356aacc3d0bbee7ad2acc0320e5fe2026da  # [linux]
+    sha256: 503545fb131ceabd78bd66b60471d1223a25ad4430c570ef8a12002582a9784e  # [win]
     folder: mkl-include
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/mkl-static-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: 5ad7cd2f15f067ab25ef06ffe3b4c6d10c821b1f298c7c4d3b65a3c859c598d4  # [linux]
+    sha256: 1dd6b6a67cea0231edea7ca97ea3b2d72b5522fc56ca44a4743a20b5778366e4  # [win]
     folder: mkl-static
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-blas-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: bfb811f8378a56104c27b3e78a1addffc04ced66ffc92d7146f6a7d06351c8ea  # [linux]
+    sha256: 92aa9820fbd8f163431c0f53a8a08b6d122d157005113c8c4845da2ea98f40e8  # [win]
     folder: onemkl-sycl-blas
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-datafitting-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: 49a52a1ca2bbbaca64c8671aa5b052232083389622422b2a56b344ce09a35e01  # [linux]
+    sha256: 2acfb8c2f94f7a770e11eb5c80257a0f7517cbb7023e7ca2da4972782f4d700c  # [win]
     folder: onemkl-sycl-datafitting
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-dft-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: e77d613407957aa07b529bd6db3687ee6ae306526dca996d15ce42d1ebc407c7  # [linux]
+    sha256: 2abbb8c94377713e558540a111a2797bc3a93e12a72e34099136a34a2fede182  # [win]
     folder: onemkl-sycl-dft
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-lapack-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: 0a61de94ab7cce85da47fe2ce3960bb4902493d3db1fbe8f4a527c85b28ce357  # [linux]
+    sha256: f14773e044f7b9dd0de8064713c139bebf7c23dcf8998a71ac17dcc4819ae18c  # [win]
     folder: onemkl-sycl-lapack
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-rng-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: 94a272cc92a7306dba6f8247974f6f1da5bc708f39173b481034bfc2a819754e  # [linux]
+    sha256: 80a89f9c8d7406e1fa56b25fd5e194f60f4aa5fc4c8eb5efa871ae9313d9903a  # [win]
     folder: onemkl-sycl-rng
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-sparse-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: 951b72a010d12d617552792df0bea7a649fae1d96b63480214c644f7778ecdd2  # [linux]
+    sha256: 4fffc0d15365205e725ab6014f5a51a04fd96bc9e7bbf4f951105430ef051182  # [win]
     folder: onemkl-sycl-sparse
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-stats-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: fe67a9910b5216a7e32996351d012b328fc5207380ec24a0c088d5bdb6964710  # [linux]
+    sha256: 951a1a538fe55331c6936d6463ccbeb138b6a55da0c516e45bdc936331e50aef  # [win]
     folder: onemkl-sycl-stats
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-vm-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: b154304f109a2c739286853d24479839610c1a8dbd0bcd5a5d49102356bdd58e  # [linux]
+    sha256: 8afde1cd6fe952ccc2b5ba455dd09ff0af6c7962529a529d18e72a53b47f71e7  # [win]
     folder: onemkl-sycl-vm
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onemkl-sycl-include-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: 1233b37d94abbc83e87e40dea7d3bf36a06a4077242888ad61ee395b02237c55  # [linux]
+    sha256: c469364bc725c442f35639d7f0f81c83f56c3ac93d37fd5c03b7646a900853b7  # [win]
     folder: onemkl-sycl-include
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/mkl-devel-dpcpp-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: d6497cee3d08f0ab68249fada4d8655de628eb182be701f8820c4f87b7276770  # [linux]
+    sha256: 57cb1481d1707e61105e3132151b0b2f635422bf36630100ed5f6ffc53f5624b  # [win]
     folder: mkl-devel-dpcpp
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/mkl-dpcpp-{{ mkl_version }}-intel_{{ mkl_buildnum }}.conda
+    sha256: e1d17540aa3ec8f54d69ae7ec19aeb7dd794c1a19157f76bcc90957bb13a91d2  # [linux]
+    sha256: 8a359cdfb6f9629bca06ff614bc8fe984d3a7d7da9a47a99b34cdf39025bdacf  # [win]
     folder: mkl-dpcpp
     no_hoist: true
   {% if win or 'conda-forge' not in my_channel_targets %}
   - url: {{ intel_ch }}/{{ target_platform }}/intel-openmp-{{ openmp_version }}-intel_{{ openmp_buildnum }}.conda
+    sha256: 68003579eccd068d3e9c6fe29a57284a7844d16df8cc43fa505472457f709732  # [win]
     folder: intel-openmp
     no_hoist: true
   {% endif %}
   - url: {{ intel_ch }}/{{ target_platform }}/dal-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
+    sha256: d123a296edbe23670ccef7c42678852368510c72efe76dd85c29c5cfbb4944b1  # [linux]
+    sha256: 0c889b0af374a3b0b6cd189459ac31e9d710141a1361d12e07d29a7bce8feb9f  # [win]
     folder: dal
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/dal-gpu-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
+    sha256: 6745cb3f6ea4700e1c1b183bf5b85c1dc9cebb6401b7eb98b950347986c8c767  # [linux]
+    sha256: ead0e5e9ea3a72347bc5f8c143d0e05742e52c5d487290afaea831c75aeb6999  # [win]
     folder: dal-gpu
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/dal-include-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
+    sha256: bc997f30475ebea533fea67dcf2879977a36cbaaaac83a3f540f96d2964bb8a2  # [linux]
+    sha256: 2d273f9305a4ce6779035e1c6c82e5ca3975dc70a568b5540dd2da0ec4bf8828  # [win]
     folder: dal-include
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/dal-static-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
+    sha256: 9123f6f1b3e9656e4470db73fe916b04d3f242a13d088783eea1da4b721d0b44  # [linux]
+    sha256: bc2bb8baade47691f32cc2984a357733bd4903c24a71147fb7934fcab8c412dd  # [win]
     folder: dal-static
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/dal-devel-{{ dal_version }}-intel_{{ dal_buildnum }}.conda
+    sha256: 70fd8444816b4e7d63975571c6713f592d89a7451041c896ac625528cee29d37  # [linux]
+    sha256: a153cd6aa57445a3289ba0288d4aa0b0d85fde45b7878ec7b658e4ad4d2cc6d0  # [win]
     folder: dal-devel
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/impi_rt-{{ impi_version }}-intel_{{ impi_buildnum }}.conda
+    sha256: 026ccf299f3f72e64fbea28662b4ab3d0826244f0d7e0ceeba9a31c5955d8c57  # [linux]
+    sha256: ec3544d93b7f684fb9d100dfc6c3f6b8a3a9220fcde9a94e3e3ccad6565f8439  # [win]
     folder: impi_rt
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/impi-devel-{{ impi_version }}-intel_{{ impi_buildnum }}.conda
+    sha256: 46401e1b8079234452755b24d2266923024329d96f1c8faa1d2ca87e92b54e38  # [linux]
+    sha256: dc6014cf5bf807fc810317d5d7c0b88468247ccb9fa99670d6b19c013bfc4f83  # [win]
     folder: impi-devel
     no_hoist: true
   - url: {{ intel_ch }}/{{ target_platform }}/onedpl-devel-{{ onedpl_version }}-intel_{{ onedpl_buildnum }}.conda
+    sha256: 4318a6b4f90b3885bc732e500d5e09da25cb351acec2a2c14545639f24e986db  # [linux]
+    sha256: 9ea20286ac72a4188705df42a3bc5d58bf33d0fce8ba4d77217fa77c179aecf4  # [win]
     folder: onedpl-devel
     no_hoist: true
 build:
